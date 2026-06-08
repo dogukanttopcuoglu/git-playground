@@ -1,1 +1,1 @@
-Git tracks project history with commits.
+Git is a tool for tracking project history and collaboration.
